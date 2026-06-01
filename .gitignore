@@ -1,0 +1,38 @@
+# Gradle / Android build output
+.gradle/
+build/
+**/build/
+
+# Local machine configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Eclipse / Buildship
+.project
+.settings/
+
+# Generated packages and signing artifacts
+*.apk
+*.ap_
+*.aab
+*.aar
+*.zip
+*.jks
+*.keystore
+
+# Logs and crash reports
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary screenshots / captures
+screen.png
+*.tmp
+*.bak
